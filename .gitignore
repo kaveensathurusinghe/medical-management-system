@@ -13,9 +13,9 @@ venv/
 db.sqlite3
 
 # Environment variables
-.env
 
 # OS/editor noise
 .DS_Store
 Thumbs.db
-.vscode/
+config.bat
+node_modules
